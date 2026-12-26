@@ -74,7 +74,7 @@
 
   <h2 id="box">It started with a cardboard box</h2>
   <p>One semester break, I had no internship and no idea what to learn next. Then I noticed a box left over from moving house. Inside were <strong>an old laptop, a router, and some cables</strong>. I had been scrolling through r/homelab, where people show off the servers they run at home, so I wondered: <strong>what if I had one too?</strong></p>
-  <p>That laptop is a server now. It has since been joined by a second machine at home and a third in the cloud, and together they run <strong>more than 10 services</strong>, from the DNS that blocks ads on my network to the monitoring that tells me when I&rsquo;ve broken something. The <a href="https://github.com/reletz/homelab">configuration is on GitHub</a> if you&rsquo;d like to look around.</p>
+  <p>That laptop is a server now, running <strong>NixOS</strong>. It has since been joined by a second machine at home running <strong>Proxmox</strong> and a third in the cloud, all connected over <strong>Tailscale</strong>, a private network. Together they run <strong>more than 10 services</strong>, many of them in <strong>Docker</strong> containers behind Traefik. They range from the DNS that blocks ads on my network to Prometheus and Grafana, the monitoring that tells me when I&rsquo;ve broken something. The <a href="https://github.com/reletz/homelab">configuration is on GitHub</a> if you&rsquo;d like to look around.</p>
   <figure>
     <img src="/img/homelab-1400.webp" srcset="/img/homelab-700.webp 700w, /img/homelab-1400.webp 1400w" sizes="(min-width: 48rem) 41rem, calc(100vw - 2.5rem)" width="1400" height="789" loading="lazy" decoding="async" alt="A white Lenovo laptop showing a system monitor, on top of a mini PC in a green crate, with yellow network cables running to a black network box.">
     <figcaption>The laptop from the box, still at work, with the second machine underneath it.</figcaption>
@@ -109,12 +109,12 @@
   </figure>
 
   <h2 id="graph">Software is made of people, too</h2>
-  <p>That mix of people and machines is also what I&rsquo;m researching. With a lecturer, I&rsquo;m building a tool that reads a project&rsquo;s GitHub history and turns it into a map of <strong>how people and code are connected</strong>: who wrote what, who reviewed it, and which parts they changed. We tested it on an open-source project with <strong>more than 5,000 commits and 1,800 pull requests</strong>, and its <strong>software copyright registration is in progress</strong>.</p>
+  <p>That mix of people and machines is also what I&rsquo;m researching. With a lecturer, I&rsquo;m building a tool that reads a project&rsquo;s GitHub history and turns it into a map of <strong>how people and code are connected</strong>: who wrote what, who reviewed it, and which parts they changed. The map lives in <strong>Neo4j</strong>, a graph database. We tested it on an open-source project with <strong>more than 5,000 commits and 1,800 pull requests</strong>, and the tool&rsquo;s <strong>software copyright registration is in progress</strong>.</p>
   <p>Code tells you what a system does. The people around it can tell you why it ended up that way, and where too much depends on one person. I like that a computer can help us see that.</p>
   <p>Knowing who did what is one thing. Knowing who to trust is another.</p>
 
   <h2 id="planes">There were also planes</h2>
-  <p>Earlier in 2026, our team was <strong>the only one from Indonesia to advance</strong> in Airbus Fly Your Ideas, a student competition, and we <strong>reached Round 2</strong>. We built <a href="https://github.com/reletz/Airbus-FYI2026">Carbon Sentinel</a>, a prototype in which five simulated aircraft learn together to spot unusual strain in their structure.</p>
+  <p>Earlier in 2026, our team was <strong>the only one from Indonesia to advance</strong> in Airbus Fly Your Ideas, a student competition, and we <strong>reached Round 2</strong>. We built <a href="https://github.com/reletz/Airbus-FYI2026">Carbon Sentinel</a>, a prototype in which five simulated aircraft learn together to spot unusual strain in their structure, an approach called <strong>federated learning</strong>.</p>
   <figure>
     <img src="/img/airbus-1400.webp" srcset="/img/airbus-700.webp 700w, /img/airbus-1400.webp 1400w" sizes="(min-width: 48rem) 41rem, calc(100vw - 2.5rem)" width="1400" height="990" loading="lazy" decoding="async" alt="Certificate from Airbus: Naufarrel Zhafif Abhista, member of team BukanTukangNyawit from Bandung Institute of Technology, Indonesia, congratulated for reaching Round 2 of the 2026 Airbus Fly Your Ideas Challenge.">
     <figcaption>The certificate. Our team name means &ldquo;not palm oil farmers&rdquo;.</figcaption>
