@@ -37,74 +37,51 @@
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <button id="theme" type="button" hidden>Dark mode</button>
-  <h1>Naufarrel <span>Zhafif Abhista</span></h1>
+  <svg class="drawing" viewBox="20 0 350 226" aria-hidden="true" focusable="false">
+    <path d="M70 110 115 85H275L230 110Z"/>
+    <path d="M115 85 86 64 34 90 70 110Z"/>
+    <path d="M113 122 99 34q-1-6 5-7l88-13q6-1 7 5l15 103Z"/>
+    <path d="m122 112-11-70q-1-4 3-5l70-10q4-1 5 3l12 82Z"/>
+    <path class="line" d="m130 58 9 6-7 9m14-1 14-2"/>
+    <path class="line" d="m226 66-7-44m35 44 8-42"/>
+    <path d="M214 112V71q0-5 5-5h42q5 0 5 5v32Z"/>
+    <path class="line" d="M223 78h.1m8 0h.1m8 0h.1"/>
+    <path d="M230 110 275 85V174L230 202Z"/>
+    <path d="M70 110H230V202H70Z"/>
+    <path d="M230 110 275 85 322 97 272 125Z"/>
+    <path d="M70 110H230L221 139H55Z"/>
+    <path class="line" d="M84 184h22m-22 7h14"/>
+    <path class="line cable" d="M182 110c2 22 14 30 8 52s-26 30-12 44 60 8 92 4 44-10 66-6"/>
+    <path d="m336 198 14 2v9l-14-1ZM350 202l9 1v4l-9-1Z"/>
+  </svg>
+  <h1>Hi, I&rsquo;m Naufarrel.</h1>
 </header>
 <main id="main">
-  <p class="intro">I study Informatics at Institut Teknologi Bandung (ITB), Indonesia, and I like finding out how systems are built, kept running, and fixed. Mostly that means servers, distributed systems, and security.</p>
-  <ul class="links">
-    <li><a href="https://github.com/reletz">GitHub</a></li>
-    <li><a href="https://www.linkedin.com/in/naufarrel-zhafif-abhista/">LinkedIn</a></li>
-    <li><!--email_off--><a href="mailto:naufarrelzhafifabhista@gmail.com">Email</a><!--/email_off--></li>
-    <li><a href="/cv.pdf">Download CV (PDF)</a></li>
-  </ul>
+  <p>I study Informatics at Institut Teknologi Bandung (ITB) in Indonesia, and I like finding out how systems are built, kept running, and fixed. You can find me as Naufarrel Zhafif Abhista on <a href="https://www.linkedin.com/in/naufarrel-zhafif-abhista/">LinkedIn</a> and as <em>reletz</em> on <a href="https://github.com/reletz">GitHub</a>.</p>
+  <p>In a hurry? I run <a href="#box">my own three-node homelab</a>, chaired <a href="#people">an orientation for 5,500 new students</a>, and was on <a href="#planes">the only Indonesian team to advance in Airbus Fly Your Ideas 2026</a>. The formal version is <a href="/cv.pdf">my CV (PDF)</a>.</p>
+  <p>If you have a few more minutes, here&rsquo;s how those fit together.</p>
 
-  <section aria-labelledby="highlights">
-    <h2 id="highlights">Highlights</h2>
-    <ul class="dated">
-      <li>
-        <span class="when">2026</span>
-        <div><h3>Airbus Fly Your Ideas</h3>
-        <p>Our team was the only one from Indonesia to advance in Airbus&rsquo;s student competition.</p></div>
-      </li>
-      <li>
-        <span class="when">2026</span>
-        <div><h3>Chair of OSKM ITB, the university&rsquo;s orientation</h3>
-        <p>Led about 3,000 committee members welcoming 5,500 new students, on a budget of over IDR 1 billion (US$55,000+).</p></div>
-      </li>
-      <li>
-        <span class="when">2025&ndash;2026</span>
-        <div><h3>Djarum Beasiswa Plus</h3>
-        <p>Merit-based scholarship.</p></div>
-      </li>
-      <li>
-        <span class="when">2022</span>
-        <div><h3>National Science Olympiad, Mathematics</h3>
-        <p>Finalist at the provincial level.</p></div>
-      </li>
-    </ul>
-  </section>
+  <h2 id="box">It started with a cardboard box</h2>
+  <p>One semester break, I had no internship and no idea what to learn next. Then I noticed a box left over from moving house. Inside were an old laptop, a router, and some cables. I had been scrolling through r/homelab, where people show off the servers they run at home, so I wondered: what if I had one too?</p>
+  <p>That laptop is a server now. It has since been joined by a second machine at home and a third in the cloud, and together they run <strong>more than 10 services</strong>, from the DNS that blocks ads on my network to the monitoring that tells me when I&rsquo;ve broken something. The <a href="https://github.com/reletz/homelab">configuration is on GitHub</a> if you&rsquo;d like to look around.</p>
+  <p>And I do break things. It&rsquo;s a good way to learn, so these days I do it to other people&rsquo;s work as well.</p>
 
-  <section aria-labelledby="projects">
-    <h2 id="projects">Things I run and build</h2>
-    <h3><a href="https://github.com/reletz/homelab">Homelab</a></h3>
-    <p>A small set of servers I look after myself: two machines at home and one in the cloud, joined by a private network. They run more than 10 services, including the DNS that turns site names into addresses, with monitoring to tell me when something breaks.</p>
-    <p class="tools">Proxmox VE, NixOS, Docker, Tailscale, Traefik, Prometheus, Grafana</p>
+  <h2 id="students">With permission, of course</h2>
+  <p>I&rsquo;m a teaching assistant for Distributed Application Architecture, a course about software that runs across many machines at once. I designed the main project for <strong>83 students in 28 groups</strong>, then built most of the system that tests it. It kills servers, slows down the network, and shifts the clocks to see what survives. Every group made it to the end.</p>
+  <p>Explaining things was already a habit by then. I used to run exam review sessions for Operating Systems and for Parallel and Distributed Systems, and about 50 of the 150 students regularly came. I also put my course notes online as <a href="https://if-notes.naufarrel.dev">if-notes</a>, which had about <strong>25,000 page views in 30 days</strong> (November to December 2026).</p>
+  <p>A room of 50 felt like a lot of people. Then came orientation.</p>
 
-    <h3><a href="https://if-notes.naufarrel.dev">if-notes</a></h3>
-    <p>My course notes, published for Informatics and Information Systems students at ITB. The site had about 25,000 page views in 30 days (Nov&ndash;Dec 2026).</p>
+  <h2 id="people">You can&rsquo;t restart 3,000 people</h2>
+  <p>In 2026 I chaired OSKM, ITB&rsquo;s orientation for new students: <strong>5,500 of them</strong>, welcomed by a committee of about 3,000, on a budget of over IDR 1 billion (US$55,000+). We closed with a surplus of more than IDR 100 million.</p>
+  <p>When a server gets stuck, I can restart it. With people, you need clear briefings and a plan for who to call when something goes wrong. It&rsquo;s still a system with a lot of moving parts, just one that needs lunch.</p>
 
-    <h3><a href="https://github.com/reletz/Airbus-FYI2026">Carbon Sentinel</a></h3>
-    <p>Our Airbus Fly Your Ideas prototype. Five simulated aircraft train a shared model together, and the system scores how far to trust each one so that a malicious participant has less influence. Tested on simulated sensor data.</p>
-    <p class="tools">Python, PyTorch, TenSEAL (homomorphic encryption)</p>
-  </section>
+  <h2 id="planes">There were also planes</h2>
+  <p>Earlier that year, our team was <strong>the only one from Indonesia to advance</strong> in Airbus Fly Your Ideas, a student competition. We built <a href="https://github.com/reletz/Airbus-FYI2026">Carbon Sentinel</a>, a prototype in which five simulated aircraft learn together to spot unusual strain in their structure.</p>
+  <p>The part I keep coming back to is trust. If one of those aircraft sends bad data on purpose, how do the others notice? Ours scores each one before listening to it. That question sits right between distributed systems and security, which is also where I&rsquo;m headed.</p>
 
-  <section aria-labelledby="teaching">
-    <h2 id="teaching">Teaching</h2>
-    <h3>Teaching assistant, Distributed Application Architecture</h3>
-    <p>Since August 2026. I designed the major project for 83 students in 28 groups, and built most of the system that tests their work by breaking things on purpose: stopped servers, slow networks, wrong clocks.</p>
-    <p class="tools">Go, Kubernetes, Elixir, Docker</p>
-    <h3>Peer tutor, Operating Systems and Parallel &amp; Distributed Systems</h3>
-    <p>February to December 2025. Ran exam review sessions that about 50 of 150 students regularly joined.</p>
-  </section>
-
-  <section aria-labelledby="education">
-    <h2 id="education">Education</h2>
-    <h3>Institut Teknologi Bandung</h3>
-    <p>Bachelor of Informatics Engineering (expected 2027) and Master of Informatics (expected 2028), on the fast track. GPA 3.87 out of 4.00.</p>
-  </section>
+  <h2 id="next">Where this is going</h2>
+  <p>I&rsquo;m on ITB&rsquo;s fast track, so I expect to finish my bachelor&rsquo;s in 2027 and a master&rsquo;s focused on security in 2028. My GPA so far is <strong>3.87 out of 4.00</strong>, and I received <strong>Djarum Beasiswa Plus</strong>, a merit-based scholarship, for 2025&ndash;2026. Before all the servers there was math: I was a provincial finalist in the National Science Olympiad in 2022.</p>
+  <p>If you need someone to keep systems running, or you have an old laptop in a box and want to know what to do with it, <!--email_off--><a href="mailto:naufarrelzhafifabhista@gmail.com">send me an email</a><!--/email_off-->. I&rsquo;d like to hear about it.</p>
 </main>
-<footer>
-  <p>Want to talk about any of this? <!--email_off--><a href="mailto:naufarrelzhafifabhista@gmail.com">Send me an email</a><!--/email_off-->.</p>
-</footer>
 </body>
 </html>
