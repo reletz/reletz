@@ -83,6 +83,9 @@ h1 { margin: clamp(2rem, 4.5vw, 4rem) 0 1.5rem; font-size: clamp(2.125rem, 1.6re
 h2 { margin: clamp(3rem, 6vw, 5rem) 0 1rem; font-size: clamp(1.5rem, 1.3rem + 0.7vw, 1.875rem); }
 p { margin: 0 0 1.25rem; text-wrap: pretty; }
 
+.links { display: flex; flex-wrap: wrap; column-gap: 1.75rem; margin: 0; padding: 0; list-style: none; }
+.links a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+
 @media print {
   #theme, .skip, .drawing { display: none !important; }
   html { font-size: 11pt; }
