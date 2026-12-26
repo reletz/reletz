@@ -1,4 +1,4 @@
-<img src="assets/box.svg" alt="A cardboard box with a laptop, a router, and a network cable in it" width="300">
+<img src="assets/box.svg" alt="A cardboard box with a laptop, a router, and a network cable in it, with the NixOS and Proxmox logos floating above" width="300">
 
 # Hi, I'm Naufarrel.
 

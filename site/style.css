@@ -77,6 +77,14 @@ header { display: flex; flex-direction: column; }
 }
 .drawing .line { fill: none; }
 .drawing .cable { stroke: var(--accent); stroke-width: 3; }
+.drawing .logo { stroke: none; }
+.nix .logo { fill: #5277c3; }
+.pve .logo { fill: #e57000; }
+@media (prefers-reduced-motion: no-preference) {
+  .bubble { animation: float 5s ease-in-out infinite alternate; }
+  .pve { animation-duration: 6.5s; }
+}
+@keyframes float { to { transform: translateY(-5px); } }
 
 h1, h2 { text-wrap: balance; line-height: 1.15; }
 h1 { margin: clamp(2rem, 4.5vw, 4rem) 0 1.5rem; font-size: clamp(2.125rem, 1.6rem + 2.2vw, 3.25rem); }
