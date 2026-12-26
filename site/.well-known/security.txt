@@ -1,0 +1,4 @@
+Contact: mailto:naufarrelzhafifabhista@gmail.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, id
+Canonical: https://naufarrel.dev/.well-known/security.txt
