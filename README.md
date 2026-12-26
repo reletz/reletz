@@ -1,39 +1,11 @@
-<div align="center">
+<img src="assets/box.svg" alt="A cardboard box with a laptop, a router, and a network cable in it" width="300">
 
-## Hi there 👋
+# Hi, I'm Naufarrel.
 
-<img src="https://c2.img.netmarble.kr/web/_event/2012/moma/1127/img/evt5/bt_start.gif" alt="Start Button" />
+Final-year Informatics student at ITB, Indonesia. I like finding out how systems are built, kept running, and fixed. Mostly that means servers, distributed systems, and security.
 
-</div>
+- **[homelab](https://github.com/reletz/homelab)**: the servers I run, starting with an old laptop from a cardboard box
+- **[if-notes](https://if-notes.naufarrel.dev)**: my course notes, open to everyone
+- **[Carbon Sentinel](https://github.com/reletz/Airbus-FYI2026)**: our Airbus Fly Your Ideas 2026 prototype
 
----
-
-Nice to meet you all. I'm Reletz, a 3rd-year CS student 👨‍💻  
-I love building cool stuff and exploring systems programming!
-Always up for learning new things and collaborating on exciting projects! 🚀
-
----
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api?username=reletz&show_icons=true&theme=radical" alt="Reletz's GitHub stats" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reletz&layout=compact&theme=radical" alt="Top Langs" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠️ Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+The longer story is at **[naufarrel.dev](https://naufarrel.dev)**. You can also find me on [LinkedIn](https://www.linkedin.com/in/naufarrel-zhafif-abhista/) and [GitLab](https://gitlab.com/reletz).

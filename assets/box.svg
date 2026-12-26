@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 350 226" width="350" height="226">
+    <style>
+      path { fill: #ffffff; stroke: #1b2226; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .line { fill: none; }
+      .cable { stroke: #0b5a78; stroke-width: 3; }
+      @media (prefers-color-scheme: dark) {
+        path { fill: #0d1117; stroke: #e3e8ea; }
+        .line { fill: none; }
+        .cable { stroke: #84c8e3; }
+      }
+    </style>
+    <path d="M70 110 115 85H275L230 110Z"/>
+    <path d="M115 85 86 64 34 90 70 110Z"/>
+    <path d="M113 122 99 34q-1-6 5-7l88-13q6-1 7 5l15 103Z"/>
+    <path d="m122 112-11-70q-1-4 3-5l70-10q4-1 5 3l12 82Z"/>
+    <path class="line" d="m130 58 9 6-7 9m14-1 14-2"/>
+    <path class="line" d="m226 66-7-44m35 44 8-42"/>
+    <path d="M214 112V71q0-5 5-5h42q5 0 5 5v32Z"/>
+    <path class="line" d="M223 78h.1m8 0h.1m8 0h.1"/>
+    <path d="M230 110 275 85V174L230 202Z"/>
+    <path d="M70 110H230V202H70Z"/>
+    <path d="M230 110 275 85 322 97 272 125Z"/>
+    <path d="M70 110H230L221 139H55Z"/>
+    <path class="line" d="M84 184h22m-22 7h14"/>
+    <path class="line cable" d="M182 110c2 22 14 30 8 52s-26 30-12 44 60 8 92 4 44-10 66-6"/>
+    <path d="m336 198 14 2v9l-14-1ZM350 202l9 1v4l-9-1Z"/>
+  </svg>
